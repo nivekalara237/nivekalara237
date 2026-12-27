@@ -12,7 +12,7 @@ After +6 years building backend systems in Java/Spring Boot, I moved to the plat
 
 | Project | What it is |
 |---|---|
-| **[local-registry](https://github.com/nivekalara237/local-registry)** | A self-hosted artifact registry in Go. Serves goreleaser release artifacts — binaries, checksums, metadata, `artifacts.json` — with an upload API. Storage is pluggable behind a driver interface modelled on Kubernetes **CSI**: local filesystem, S3/EFS, Ceph, Azure Blob, FTP. |
+| **[local-registry](https://github.com/nivekalara237/local-registry)** | A self-hosted artifact registry in Go. Serves goreleaser release artifacts — binaries, checksums, metadata, `artifacts.json` — with an upload API. It supports many storage type as local filesystem, S3/EFS, Azure Blob, and many others. |
 | **[localregctl](https://github.com/nivekalara237/localregctl)** | The CLI for `local-registry` — push, list and manage artifacts from a terminal or a CI job. |
 | **[sonarbridge-go](https://github.com/nivekalara237/sonarbridge-go)** | Brings SonarQube quality reports into GitLab and GitHub merge requests. Built on a plugin architecture: **HashiCorp go-plugin + gRPC + Protocol Buffers**, each VCS provider running out-of-process. |
 | **[ci-bridge-plugin-sdk](https://github.com/nivekalara237/ci-bridge-plugin-sdk)** | The plugin contract for the above — protobuf definitions, generated stubs and capability negotiation — so anyone can add a VCS provider without recompiling the tool. |
